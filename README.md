@@ -1,6 +1,3 @@
-# diinki aero Hyprland config
-I've decided to use Hyprland as the tiling window manager of choice for the
-'diinki aero' rice. 
+# My current and very evolving config
 
-These are the config files, everything is well commented, so take a look and
-customize everything to your liking.
+This is just the hyprland config I use, it's quite basic
